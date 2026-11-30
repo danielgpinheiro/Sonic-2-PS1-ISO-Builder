@@ -163,6 +163,7 @@ instruction by instruction):
   Siekierka.
 - **[psx-spx](https://psx-spx.consoledev.net/)** hardware documentation: Martin "nocash" Korth and contributors.
 - **Loading icon and memory card icon**: fan-made pixel art, author unknown (contact us for credit).
+- **QA testing:** [juiceala](https://retrogametalk.com/members/juiceala.27541/).
 
 Licensed under the RSDKv3/v4 decompilation license ([LICENSE.md](LICENSE.md)). **Not for commercial use. No game assets
 are distributed** — you build the disc from your own copy of the game. Third-party licenses are in
